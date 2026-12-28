@@ -1,6 +1,6 @@
 .venv/
 venv/
-__pychache__/
+__pycache__/
 .env
 .streamlit/secrets.toml
 chroma_db/
